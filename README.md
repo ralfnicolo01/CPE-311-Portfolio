@@ -1,5 +1,3 @@
-
-
 ## Course Description
 
 This repository holds my laboratory work for CPE 311. 
@@ -28,11 +26,12 @@ This repository holds my laboratory work for CPE 311.
 
 | [Prelim](Prelims) | [Midterm](Midterms) | [Final](Finals) |
 |:--|:--|:--|
-| Introduction to Computational Thinking and Optimization |  Decision Trees and Dynamic Programming |
-| Graph Theory | Logarithmic and Algorithmic Thinking | Problem Solving and Abstraction |
-| Introduction to Data Analysis and Tools | Data Engineering: Wrangling with Pandas | Aggregating Pandas DataFrames | PySpark |
-| Data Visualization using Pandas | Data Visualization using Pandas | Data Analysis using Python |
-| Data Storytelling and Advanced Analytics | Introduction to Machine Learning |
+| Introduction to Computational Thinking and Optimization | Introduction to Data Analysis and Tools | Data Storytelling and Advanced Analytics |
+| Decision Trees and Dynamic Programming | Data Engineering: Wrangling with Pandas | Introduction to Machine Learning |
+| Graph Theory | Aggregating Pandas DataFrames | |
+| Logarithmic and Algorithmic Thinking | PySpark | |
+| Problem Solving and Abstraction | Data Visualization using Pandas, Matplotlib and Seaborn | |
+| | Data Analysis using Python | |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=30363d&height=1" width="100%" alt=""/>
 
